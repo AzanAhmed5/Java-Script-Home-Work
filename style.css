@@ -1,0 +1,28 @@
+*{
+    margin: 0%;
+    padding:0%}
+.java{
+    color: black;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30%;
+    margin-right: 10%;
+    margin-bottom: 0%;
+  word-spacing: 5px;
+  margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT',  'Trebuchet MS', sans-serif;
+}
+.section{
+ align-items: center;
+ justify-content: center;
+ line-height: 30px;
+ margin: 100px; 
+ 
+}
+.name{
+ font-family: sans-serif;
+ line-height: 20px;
+ font-weight: 700;
+ padding-bottom: 3px;
+ margin: 0px;
+}
